@@ -1,0 +1,6 @@
+[project]
+name = "qti-numbering-engine"
+slug = "qti-numbering-engine"
+
+[amem]
+server = "https://amem.flusci.org"
